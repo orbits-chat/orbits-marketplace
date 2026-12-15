@@ -15,7 +15,8 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/build.mjs --offline
   build:
-    if: github.event_name != 'pull_request'
+    # Fetches the live manifests: run by hand (Actions › ci › Run workflow) once the apps are deployed.
+    if: github.event_name == 'workflow_dispatch'
     needs: check
     runs-on: ubuntu-latest
     steps:
