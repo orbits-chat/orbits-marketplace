@@ -4,6 +4,9 @@ The global app index for [space](https://github.com/startup-meme-lab/space-new-b
 `SPACE_MARKETPLACE_URL` (default `https://space-apps.startupme.me/catalog.json`) and show its apps to their admins
 under Server › Apps › Marketplace. How apps, manifests and catalogs work: [docs/marketplace.md](https://github.com/startup-meme-lab/space-new-backend/blob/main/docs/marketplace.md).
 
+Running your own marketplace instead: fork this repository, edit `apps.json`, build, serve `dist/catalog.json` and set
+`SPACE_MARKETPLACE_URL` to it ([docs/marketplace.md › Running your own marketplace](https://github.com/startup-meme-lab/space-new-backend/blob/main/docs/marketplace.md#4a-running-your-own-marketplace)).
+
 ## Files
 
 - `apps.json`: the reviewed list. Each entry is `{"manifest_url", "verified", "featured"}`.
