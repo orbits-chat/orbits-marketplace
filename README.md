@@ -1,11 +1,11 @@
 # orbits marketplace
 
-The global app index for [orbits](https://github.com/startup-meme-lab/orbits) servers. Servers read it from
+The global app index for [orbits](https://github.com/orbits-chat/orbits) servers. Servers read it from
 `ORBITS_MARKETPLACE_URL` (default `https://orbits-apps.startupme.me/catalog.json`) and show its apps to their admins
-under Server › Apps › Marketplace. How apps, manifests and catalogs work: [docs/marketplace.md](https://github.com/startup-meme-lab/orbits/blob/main/docs/marketplace.md).
+under Server › Apps › Marketplace. How apps, manifests and catalogs work: [docs/marketplace.md](https://github.com/orbits-chat/orbits/blob/main/docs/marketplace.md).
 
 Running your own marketplace instead: fork this repository, edit `apps.json`, build, serve `dist/catalog.json` and set
-`ORBITS_MARKETPLACE_URL` to it ([docs/marketplace.md › Running your own marketplace](https://github.com/startup-meme-lab/orbits/blob/main/docs/marketplace.md#4a-running-your-own-marketplace)).
+`ORBITS_MARKETPLACE_URL` to it ([docs/marketplace.md › Running your own marketplace](https://github.com/orbits-chat/orbits/blob/main/docs/marketplace.md#4a-running-your-own-marketplace)).
 
 ## Files
 
