@@ -1,16 +1,16 @@
-# space marketplace
+# orbits marketplace
 
-The global app index for [space](https://github.com/startup-meme-lab/space-new-backend) servers. Servers read it from
-`SPACE_MARKETPLACE_URL` (default `https://space-apps.startupme.me/catalog.json`) and show its apps to their admins
-under Server › Apps › Marketplace. How apps, manifests and catalogs work: [docs/marketplace.md](https://github.com/startup-meme-lab/space-new-backend/blob/main/docs/marketplace.md).
+The global app index for [orbits](https://github.com/startup-meme-lab/orbits) servers. Servers read it from
+`ORBITS_MARKETPLACE_URL` (default `https://orbits-apps.startupme.me/catalog.json`) and show its apps to their admins
+under Server › Apps › Marketplace. How apps, manifests and catalogs work: [docs/marketplace.md](https://github.com/startup-meme-lab/orbits/blob/main/docs/marketplace.md).
 
 Running your own marketplace instead: fork this repository, edit `apps.json`, build, serve `dist/catalog.json` and set
-`SPACE_MARKETPLACE_URL` to it ([docs/marketplace.md › Running your own marketplace](https://github.com/startup-meme-lab/space-new-backend/blob/main/docs/marketplace.md#4a-running-your-own-marketplace)).
+`ORBITS_MARKETPLACE_URL` to it ([docs/marketplace.md › Running your own marketplace](https://github.com/startup-meme-lab/orbits/blob/main/docs/marketplace.md#4a-running-your-own-marketplace)).
 
 ## Files
 
 - `apps.json`: the reviewed list. Each entry is `{"manifest_url", "verified", "featured"}`.
-- `scripts/build.mjs`: fetches every manifest, checks it with the same rules space servers apply, and writes
+- `scripts/build.mjs`: fetches every manifest, checks it with the same rules orbits servers apply, and writes
   `dist/catalog.json` with a snapshot of each manifest (what servers show before they ever contact the app).
 
 ```sh
@@ -28,7 +28,7 @@ Open a pull request that adds your entry to `apps.json` with `"verified": false,
 3. pass `node scripts/build.mjs`.
 
 **Verified** means the maintainers reviewed the app: it does what its description says, asks for no more than it
-needs, says where data goes, and is maintained. Servers with `SPACE_APP_POLICY=verified` let workspace admins
+needs, says where data goes, and is maintained. Servers with `ORBITS_APP_POLICY=verified` let workspace admins
 install verified apps without a server admin offering them first. **Featured** apps are shown first.
 
 License: [Apache-2.0](LICENSE). Copyright 2026 Startup Meme Lab.

@@ -1,27 +1,27 @@
 {
   "apps": [
     {
-      "manifest_url": "https://space-apps.startupme.me/summary/manifest.json",
+      "manifest_url": "https://orbits-apps.startupme.me/summary/manifest.json",
       "verified": true,
       "featured": true
     },
     {
-      "manifest_url": "https://space-apps.startupme.me/ask/manifest.json",
+      "manifest_url": "https://orbits-apps.startupme.me/ask/manifest.json",
       "verified": true,
       "featured": true
     },
     {
-      "manifest_url": "https://space-apps.startupme.me/checkin/manifest.json",
+      "manifest_url": "https://orbits-apps.startupme.me/checkin/manifest.json",
       "verified": true,
       "featured": true
     },
     {
-      "manifest_url": "https://space-apps.startupme.me/kindness/manifest.json",
+      "manifest_url": "https://orbits-apps.startupme.me/kindness/manifest.json",
       "verified": true,
       "featured": false
     },
     {
-      "manifest_url": "https://space-apps.startupme.me/poll/manifest.json",
+      "manifest_url": "https://orbits-apps.startupme.me/poll/manifest.json",
       "verified": true,
       "featured": false
     }

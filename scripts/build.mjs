@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: Apache-2.0
-// Builds the global index from apps.json: fetches every manifest, checks it with the rules space servers apply
-// (docs/marketplace.md in space-new-backend), and writes dist/catalog.json with a snapshot of each manifest.
+// Builds the global index from apps.json: fetches every manifest, checks it with the rules orbits servers apply
+// (docs/marketplace.md in orbits), and writes dist/catalog.json with a snapshot of each manifest.
 //   node scripts/build.mjs            fetch and build
 //   node scripts/build.mjs --offline  only check apps.json itself (pull requests before the app is live)
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const offline = process.argv.includes('--offline')
-const allowLocal = process.argv.includes('--allow-localhost') // testing against a local space-apps
+const allowLocal = process.argv.includes('--allow-localhost') // testing against a local orbits-apps
 const SCOPES = new Set(['workspace:admin', 'members:invite', 'members:remove', 'channels:create', 'channels:manage', 'messages:moderate'])
 const ID = /^[a-z0-9]+(\.[a-z0-9-]+)+$/
 
@@ -47,7 +47,7 @@ mkdirSync('dist', { recursive: true })
 writeFileSync('dist/catalog.json', JSON.stringify({ generated_at: new Date().toISOString(), apps: out }, null, 2) + '\n')
 console.log(`dist/catalog.json: ${out.length} apps`)
 
-/** The manifest rules of space servers (Marketplace.validate). */
+/** The manifest rules of orbits servers (Marketplace.validate). */
 function check(url, m) {
   const p = []
   if (m.manifest_version !== 1) p.push('manifest_version must be 1')
